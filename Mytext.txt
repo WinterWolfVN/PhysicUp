@@ -1,1 +1,1 @@
--fno-exceptions -fno-rtti -O3
+aarch64-linux-android24-clang++ -O3 -fno-exceptions -fno-rtti -shared
